@@ -1,0 +1,1225 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gabriel Designer · Painel</title>
+<meta name="theme-color" content="#F2F3EF">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/png" href="/assets/icons/favicon.png">
+<link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
+<script>try{var t=localStorage.getItem('tema');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/app.css">
+<link rel="stylesheet" href="/assets/css/scheduler.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><img class="waves" src="/assets/img/waves-flat.webp" alt=""></div>
+<div class="app">
+
+  <aside class="side"><div class="side-in glass">
+    <span class="logo"><img class="l-light" src="/assets/img/logo-light.webp" alt="Gabriel Designer"><img class="l-dark" src="/assets/img/logo-dark.webp" alt="Gabriel Designer"></span>
+    <div class="app-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg> Instagram Scheduler</div>
+    <div class="nav-group">Principal</div>
+    <nav class="nav" id="tabs" role="tablist" aria-label="Seções"><button type="button" role="tab" data-tab="calendario" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Calendário</button><button type="button" role="tab" data-tab="posts" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Posts</button><button type="button" role="tab" data-tab="contas" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Contas</button><button type="button" role="tab" data-tab="pautas" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg>Pautas</button></nav>
+    <div class="nav-group">Outros</div><nav class="nav" id="nav-outros" role="tablist" aria-label="Administração"><button type="button" role="tab" data-tab="logins" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg>Logins</button><button type="button" class="act-senha" id="btn-senha"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg>Alterar senha</button></nav>
+    <div class="side-foot"><div class="seg full" role="group" aria-label="Tema"><button type="button" data-theme-set="light" title="Tema Claro"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Claro</span></button><button type="button" data-theme-set="dark" title="Tema Escuro"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Escuro</span></button><button type="button" data-theme-set="auto" title="Tema Auto"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>Auto</span></button></div>
+      <div class="me">
+        <div class="avatar" id="who-av">?</div>
+        <div style="min-width:0;flex:1"><div class="nm"><span id="who-nome">…</span> <span class="badge" id="who-papel"></span></div><div class="em" id="who-email"></div></div>
+        <button class="btn ghost sm icon act-sair" type="button" id="btn-sair" title="Sair" aria-label="Sair"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg></button>
+
+      </div>
+    </div>
+  </div></aside>
+
+  <main class="main"><div class="panel glass">
+    <header class="top">
+      <h1><span class="crumb">Gabriel Designer</span><span id="titulo">…</span></h1>
+      <button class="btn icon mob-only" type="button" data-theme-cycle title="Alternar tema" aria-label="Alternar tema"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button class="btn icon mob-only act-senha" type="button" title="Alterar senha" aria-label="Alterar senha"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg></button>
+      <button class="btn icon mob-only act-sair" type="button" title="Sair" aria-label="Sair"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg></button>
+    </header>
+
+    <div id="content">
+      <section class="card hero hero-card">
+        <div><div class="lbl"><span id="hero-lbl">Posts agendados</span></div><div class="sub" id="hero-sub">Calendário de postagens, pautas e Instagram num lugar só.</div></div>
+        <div class="val num" id="hero-n">–</div>
+      </section>
+
+      <div class="admin-bar" id="admin-bar" hidden>
+        <label for="f-login">Ver dados de</label>
+        <select id="f-login"></select>
+        <span class="muted small" id="f-dica"></span>
+      </div>
+
+      <!-- ================= CALENDÁRIO ================= -->
+      <section class="view" id="v-calendario" hidden>
+        <div class="card">
+          <div class="sec" style="margin-top:0">
+            <h2>1 · Escolha a semana</h2>
+            <div class="cal-nav">
+              <button class="btn ic" id="cal-prev" type="button" aria-label="Mês anterior">‹</button>
+              <strong class="cal-mes" id="cal-mes">…</strong>
+              <button class="btn ic" id="cal-next" type="button" aria-label="Próximo mês">›</button>
+              <button class="btn" id="cal-hoje" type="button">Ir para hoje</button>
+              <div class="weeks" id="cal-sem" role="tablist" aria-label="Semanas do mês"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec">
+          <h2>2 · Resumo da semana</h2>
+          <p class="sec-desc">Toque num quadro para filtrar a tabela. Toque de novo para ver tudo.</p>
+          <div class="stats4" id="cal-stats">
+            <button class="stat atraso" data-f="atraso" aria-pressed="false"><span>Atrasados e com erro<small>precisam de atenção</small></span><b id="s-atraso">0</b></button>
+            <button class="stat falta" data-f="falta" aria-pressed="false"><span>A postar<small>hoje e próximos dias</small></span><b id="s-falta">0</b></button>
+            <button class="stat agenda" data-f="agenda" aria-pressed="false"><span>Agendados<small>ainda não postados</small></span><b id="s-agenda">0</b></button>
+            <button class="stat feito" data-f="feito" aria-pressed="false"><span>Postados ✓<small>já confirmados</small></span><b id="s-feito">0</b></button>
+          </div>
+        </div>
+
+        <div class="sec">
+          <div class="card">
+            <div class="view-head">
+              <div><h2 style="margin-bottom:4px">3 · Tabela de postagens</h2>
+                <p class="sec-desc" style="margin:0">Cada linha é um cliente e cada coluna é um dia. <b>Clique num dia</b> para postar, agendar ou ver o status.</p></div>
+              <button class="btn" type="button" id="cal-clientes">Editar clientes e dias</button>
+            </div>
+            <div class="table-wrap"><table class="cal"><thead><tr id="cal-thead"></tr></thead><tbody id="cal-tbody"></tbody></table></div>
+            <div class="legend2" aria-label="Legenda">
+              <span><span class="tag c-hoje">Postar hoje</span> dia de postar</span>
+              <span><span class="tag c-apostar">A postar</span> próximos dias</span>
+              <span><span class="tag c-atrasado">Atrasado</span> dia já passou</span>
+              <span><span class="tag c-agendado">Agendado</span> ainda NÃO foi postado</span>
+              <span><span class="tag c-publicando">Enviando…</span> aguardando o Instagram</span>
+              <span><span class="tag c-postado">Postado ✓</span> confirmado pelo Instagram</span>
+              <span><span class="tag c-manual">Postado</span> marcado à mão</span>
+              <span><span class="tag c-falta_criar">Falta criar</span> conteúdo ainda não preparado</span>
+              <span><span class="tag c-erro">Erro</span> não foi postado</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec">
+          <div class="card">
+            <h2>4 · O que falta postar nesta semana</h2>
+            <p class="sec-desc">Lista do que ainda precisa sair, com a pauta sugerida. Clique em <b>Postar</b> para abrir a janela de foto e descrição.</p>
+            <div id="cal-pend"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= POSTS ================= -->
+      <section class="view" id="v-posts" hidden>
+        <div class="view-head"><h2>Todos os <em>posts</em></h2><button class="btn pri" type="button" id="btn-novo-post">+ Novo post avulso</button></div>
+        <p class="sec-desc">Aqui ficam todos os posts, com o status real. <b>Postado ✓</b> só aparece depois que o Instagram confirma.</p>
+        <section class="card">
+          <div class="chips" id="chips" role="group" aria-label="Filtrar por status"></div>
+          <div id="posts"></div>
+        </section>
+      </section>
+
+      <!-- ================= CONTAS ================= -->
+      <section class="view" id="v-contas" hidden>
+        <div class="view-head"><h2>Contas do <em>Instagram</em></h2><a class="btn pri" id="btn-conectar" href="/auth/instagram/login">+ Conectar conta</a></div>
+        <p class="sec-desc">As contas conectadas aqui podem ser vinculadas a um cliente do calendário (em “Editar clientes e dias”).</p>
+        <section class="card"><div id="contas"></div></section>
+      </section>
+
+      <!-- ================= PAUTAS ================= -->
+      <section class="view" id="v-pautas" hidden>
+        <div class="card">
+          <div class="lib-head">
+            <div><h2>Pautas dos clientes</h2><p>Uma aba por cliente. Adicione, edite, exclua ou suba pautas de um arquivo. Marque cada pauta ao usá-la (ou deixe o sistema marcar quando o post sair). As marcadas saem em amarelo no DOCX exportado.</p></div>
+            <div class="lib-actions">
+              <button class="btn pri" type="button" id="pt-importar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg> Subir pautas</button>
+              <button class="btn" type="button" id="pt-novocli">+ Novo cliente</button>
+              <button class="btn" type="button" id="pt-zip">Exportar todos (ZIP)</button>
+              <button class="btn" type="button" id="pt-clearall">Desmarcar tudo</button>
+            </div>
+          </div>
+          <div class="ctabs" id="pt-tabs" role="tablist" aria-label="Clientes"></div>
+          <div id="pt-panel"></div>
+        </div>
+      </section>
+
+      <!-- ================= LOGINS ================= -->
+      <section class="view" id="v-logins" hidden>
+        <div class="grid">
+          <section class="card">
+            <h2>Novo <em>login</em></h2>
+            <form id="form-login" novalidate autocomplete="off">
+              <label class="lbl" for="n-user">Usuário</label>
+              <input type="text" id="n-user" maxlength="32" autocapitalize="none" spellcheck="false" placeholder="ex.: loja.maria">
+              <label class="lbl" for="n-senha">Senha (mín. 10 caracteres)</label>
+              <div class="inline"><input type="text" id="n-senha" autocomplete="off" spellcheck="false"><button class="btn" type="button" id="n-gerar">Gerar</button></div>
+              <label class="lbl" for="n-papel">Tipo de login</label>
+              <select id="n-papel"><option value="usuario">Usuário</option><option value="leitor">Somente leitura</option><option value="admin">Administrador</option></select>
+              <p class="tipo-desc" id="n-desc"></p>
+              <div id="n-dono-box" hidden><label class="lbl" for="n-dono">Pode ver os dados de</label><select id="n-dono"></select></div>
+              <button class="btn pri submit" type="submit" id="n-criar">Criar login</button>
+            </form>
+            <div class="cred" id="cred" hidden>
+              <strong>Copie agora: a senha não aparece de novo.</strong>
+              <code id="cred-txt"></code>
+              <button class="btn" type="button" id="cred-copiar">Copiar usuário e senha</button>
+            </div>
+          </section>
+          <section class="card"><h2>Logins <em>criados</em></h2><div id="lista-logins"></div></section>
+        </div>
+      </section>
+    </div>
+  </div></main>
+
+  <nav class="mob-nav glass" role="tablist" aria-label="Seções"><button type="button" role="tab" data-tab="calendario" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Calendário</button><button type="button" role="tab" data-tab="posts" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Posts</button><button type="button" role="tab" data-tab="contas" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Contas</button><button type="button" role="tab" data-tab="pautas" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg>Pautas</button><button type="button" role="tab" data-tab="logins" aria-selected="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg>Logins</button></nav>
+</div>
+
+<!-- ================= JANELA DE POSTAR ================= -->
+<dialog id="dlg-postar" class="pz" aria-labelledby="pz-titulo">
+<div class="pz-in">
+  <div class="pz-head">
+    <div><h2 id="pz-titulo">Postar</h2><p class="muted small" id="pz-sub" style="margin:4px 0 0"></p></div>
+    <button class="btn-link" type="button" id="pz-x">Fechar ✕</button>
+  </div>
+  <div class="pz-aviso" id="pz-aviso"></div>
+  <div class="pz-resumo" id="pz-resumo" hidden></div>
+  <form id="pz-form" novalidate>
+    <div class="pz-cols">
+      <div class="pz-col pz-col-foto">
+        <section class="pz-sec pz-foto">
+          <h3><i>1</i> Foto</h3>
+          <div class="drop" id="pz-drop">
+            <input type="file" id="pz-arq" accept="image/jpeg,image/png">
+            <div id="pz-vazio"><svg class="drop-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg><strong>Arraste a foto ou clique para escolher</strong><span class="muted small">JPEG ou PNG, até 8 MB</span></div>
+            <img id="pz-prev" alt="Prévia da foto" hidden>
+          </div>
+        </section>
+      </div>
+      <div class="pz-col">
+        <section class="pz-sec">
+          <h3><i>2</i> Descrição</h3>
+          <div id="pz-pauta-box"><label class="lbl" for="pz-pauta">Escolher a pauta do cliente</label><select id="pz-pauta"></select></div>
+          <label class="lbl" for="pz-leg">Descrição do post (pode editar)</label>
+          <textarea id="pz-leg" maxlength="2200" placeholder="Escreva a descrição..."></textarea>
+          <div class="counter muted small" id="pz-cont">0 / 2200</div>
+        </section>
+        <div class="pz-duo">
+          <section class="pz-sec">
+            <h3><i>3</i> Conta do Instagram</h3>
+            <select id="pz-conta" aria-label="Conta do Instagram"></select>
+            <label class="chk" id="pz-vinc-box" hidden style="margin-top:10px"><input type="checkbox" id="pz-vinc"> Usar sempre esta conta para este cliente</label>
+          </section>
+          <section class="pz-sec">
+            <h3><i>4</i> Quando postar</h3>
+            <div class="modo">
+              <label><input type="radio" name="pz-quando" value="agora" checked><span>Postar agora</span></label>
+              <label><input type="radio" name="pz-quando" value="agendar"><span>Agendar</span></label>
+            </div>
+            <div id="pz-data-box" hidden style="margin-top:12px"><input type="datetime-local" id="pz-data" aria-label="Data e hora"><div class="muted small" style="margin-top:6px">Horário de Brasília</div></div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <div class="hint" id="pz-erro" hidden></div>
+    <div class="pz-foot">
+      <p class="muted small" style="margin:0">O dia só vira <b>Postado ✓</b> depois que o Instagram confirmar a publicação.</p>
+      <div class="dact"><button type="button" class="btn" id="pz-cancelar">Cancelar</button><button class="btn pri" type="submit" id="pz-enviar">Postar agora</button></div>
+    </div>
+  </form>
+  <div class="pz-extra" id="pz-extra" hidden></div>
+</div>
+</dialog>
+
+<!-- ================= EDITAR CLIENTES ================= -->
+<dialog id="dlg-clientes" class="cl">
+  <h2>Editar <em>clientes e dias</em></h2>
+  <p class="muted small">Marque os dias em que cada cliente precisa de post e escolha a conta do Instagram dele. Tudo é salvo na hora.</p>
+  <div id="cl-lista"></div>
+  <form class="cl-add" id="cl-add" novalidate>
+    <h3>Adicionar cliente</h3>
+    <div class="cl-row" style="border:0;padding:0">
+      <input type="text" id="cl-nome" placeholder="Nome do cliente" autocomplete="off">
+      <select id="cl-conta"></select>
+    </div>
+    <div class="dchk" id="cl-dias" style="margin-top:10px"></div>
+    <div class="dact"><button class="btn pri" type="submit">Adicionar</button></div>
+  </form>
+  <div class="dact"><button class="btn" type="button" id="cl-fechar">Pronto</button></div>
+</dialog>
+
+<dialog id="dlg-senha">
+  <h2>Alterar <em>senha</em></h2>
+  <form id="form-senha" novalidate>
+    <label class="lbl" for="s-atual">Senha atual</label><input type="password" id="s-atual" autocomplete="current-password">
+    <label class="lbl" for="s-nova">Nova senha (mín. 10 caracteres)</label><input type="password" id="s-nova" autocomplete="new-password">
+    <label class="lbl" for="s-rep">Repita a nova senha</label><input type="password" id="s-rep" autocomplete="new-password">
+    <div class="dact"><button class="btn" type="button" id="s-cancelar">Cancelar</button><button class="btn pri" type="submit">Salvar</button></div>
+  </form>
+</dialog>
+
+<!-- ================= PAUTAS: CLIENTE (novo / renomear) ================= -->
+<dialog id="dlg-pcliente">
+  <h2 id="pc-titulo">Novo cliente</h2>
+  <form id="form-pcliente" novalidate>
+    <label class="lbl" for="pc-nome">Nome do cliente</label>
+    <input type="text" id="pc-nome" maxlength="120" autocomplete="off" placeholder="ex.: Padaria Pão Quente">
+    <p class="muted small" style="margin:8px 0 0">Use o mesmo nome do cliente no Calendário: assim as pautas aparecem como sugestão nos dias de postar.</p>
+    <div class="dact"><button type="button" class="btn" id="pc-cancelar">Cancelar</button><button class="btn pri" type="submit" id="pc-salvar">Salvar</button></div>
+  </form>
+</dialog>
+
+<!-- ================= PAUTAS: PAUTA (nova / editar) ================= -->
+<dialog id="dlg-pauta" class="pauta-dlg">
+  <div class="pz-head"><div><h2 id="pp-h">Nova pauta</h2><p class="muted small" id="pp-cli" style="margin:4px 0 0"></p></div><button class="btn-link" type="button" id="pp-x">Fechar ✕</button></div>
+  <form id="form-pauta" novalidate>
+    <label class="lbl" for="pp-t">Título</label>
+    <input type="text" id="pp-t" maxlength="300" autocomplete="off" placeholder="Tema ou chamada do post">
+    <label class="lbl" for="pp-d">Descrição (legenda do post)</label>
+    <textarea id="pp-d" maxlength="6000" placeholder="Texto que vai na legenda, com contato e hashtags"></textarea>
+    <div class="counter muted small" id="pp-cont">0 / 6000</div>
+    <label class="lbl" for="pp-x2">Detalhes (opcional)</label>
+    <textarea id="pp-x2" class="curta" maxlength="1000" placeholder="Subtítulo da arte, sugestão de imagem, observações…"></textarea>
+    <div class="dact"><button type="button" class="btn" id="pp-cancelar">Cancelar</button><button type="button" class="btn" id="pp-outra">Salvar e adicionar outra</button><button class="btn pri" type="submit" id="pp-salvar">Salvar</button></div>
+  </form>
+</dialog>
+
+<!-- ================= PAUTAS: SUBIR DE UM ARQUIVO ================= -->
+<dialog id="dlg-importar" class="im">
+  <div class="pz-head"><div><h2>Subir pautas</h2><p class="muted small" style="margin:4px 0 0">Envie um DOCX (ou TXT) e escolha quais pautas importar.</p></div><button class="btn-link" type="button" id="im-x">Fechar ✕</button></div>
+  <form id="form-importar" novalidate>
+    <div class="im-cols">
+      <div class="im-col">
+        <section class="pz-sec">
+          <h3><i>1</i> Cliente</h3>
+          <select id="im-cli" aria-label="Cliente"></select>
+          <div id="im-novo-box" hidden style="margin-top:10px"><label class="lbl" for="im-novo">Nome do novo cliente</label><input type="text" id="im-novo" maxlength="120" autocomplete="off" placeholder="ex.: Padaria Pão Quente"></div>
+          <div id="im-modo-box" hidden style="margin-top:12px">
+            <div class="modo"><label><input type="radio" name="im-modo" value="add" checked><span>Acrescentar</span></label><label><input type="radio" name="im-modo" value="sub"><span>Substituir todas</span></label></div>
+          </div>
+        </section>
+        <section class="pz-sec">
+          <h3><i>2</i> Arquivo</h3>
+          <div class="drop" id="im-drop">
+            <input type="file" id="im-arq" accept=".docx,.txt,.md,.csv">
+            <div><svg class="drop-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg><strong id="im-nome">Arraste o arquivo ou clique para escolher</strong><span class="muted small">DOCX ou TXT, até 30 MB</span></div>
+          </div>
+          <p class="muted small" style="margin:10px 0 0">Cada pauta precisa de <b>Título:</b> e <b>Descrição:</b> (como nos seus documentos). Em TXT, separe as pautas com uma linha <b>---</b>.</p>
+        </section>
+      </div>
+      <section class="pz-sec im-prev">
+        <h3><i>3</i> Prévia <span class="muted small" id="im-conta" style="font-weight:400;margin-left:auto"></span></h3>
+        <div class="im-vazio muted" id="im-vazio">Escolha um arquivo para ver as pautas encontradas.</div>
+        <div id="im-prev-box" hidden>
+          <div class="pact" style="margin:0 0 10px"><button type="button" class="btn" id="im-todas">Marcar todas</button><button type="button" class="btn" id="im-nenhuma">Desmarcar todas</button></div>
+          <div class="im-list" id="im-list"></div>
+        </div>
+      </section>
+    </div>
+    <div class="pz-foot"><p class="muted small" style="margin:0">Confira a prévia: documentos fora do padrão podem trazer linhas que não são pautas.</p>
+      <div class="dact"><button type="button" class="btn" id="im-cancelar">Cancelar</button><button class="btn pri" type="submit" id="im-enviar" disabled>Importar</button></div></div>
+  </form>
+</dialog>
+<div id="toasts" class="toasts" popover="manual"></div>
+
+<script>
+/* ================= base ================= */
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const TZ = 'America/Sao_Paulo';
+const MAX_MB = 8;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function h(tag, props = {}, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === 'class') el.className = v;
+    else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v);
+  }
+  el.append(...kids.filter(x => x != null && x !== false));
+  return el;
+}
+async function api(url, opts) {
+  const r = await fetch(url, opts);
+  if (r.status === 401) { location.href = '/login?erro=sessao'; throw new Error('Sessão expirada'); }
+  let data = null;
+  try { data = await r.json(); } catch {}
+  if (!r.ok) {
+    const d = data && data.detail;
+    throw new Error(typeof d === 'string' ? d : (d ? JSON.stringify(d) : 'Erro ' + r.status));
+  }
+  return data;
+}
+const jsend = (url, body, method = 'POST') => api(url, { method, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+function toast(msg, tipo = 'ok') {
+  const t = h('div', { class: 'toast ' + (tipo === 'err' ? 'err' : '') }, msg);
+  const box = $('#toasts');
+  if (box.showPopover) { try { if (box.matches(':popover-open')) box.hidePopover(); box.showPopover(); } catch {} }
+  box.append(t);
+  setTimeout(() => t.remove(), 5000);
+}
+const fmt = (iso, soData = false) => new Date(iso).toLocaleString('pt-BR', soData
+  ? { dateStyle: 'short', timeZone: TZ }
+  : { dateStyle: 'short', timeStyle: 'short', timeZone: TZ });
+let eu = null;
+const admin = () => eu && eu.papel === 'admin';
+const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
+/* tema: claro / escuro / automático (igual ao CRM). A chave 'tema' continua a mesma de antes */
+function aplicarTema(t) {
+  try { t = t || localStorage.getItem('tema') || 'auto'; } catch { t = t || 'auto'; }
+  const r = document.documentElement;
+  if (t === 'auto') r.removeAttribute('data-theme'); else r.setAttribute('data-theme', t);
+  const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme:dark)').matches);
+  const meta = document.querySelector('meta[name=theme-color]'); if (meta) meta.setAttribute('content', dark ? '#0B0C09' : '#F2F3EF');
+  $$('[data-theme-set]').forEach(b => b.classList.toggle('on', b.dataset.themeSet === t));
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-theme-set]');
+  if (b) { try { localStorage.setItem('tema', b.dataset.themeSet); } catch {} aplicarTema(b.dataset.themeSet); return; }
+  if (e.target.closest('[data-theme-cycle]')) {
+    let a = 'auto'; try { a = localStorage.getItem('tema') || 'auto'; } catch {}
+    const novo = { light: 'dark', dark: 'auto', auto: 'light' }[a] || 'light';
+    try { localStorage.setItem('tema', novo); } catch {}
+    aplicarTema(novo);
+  }
+});
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => aplicarTema());
+aplicarTema();
+
+/* ================= helpers de data ================= */
+const DIAS = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'];
+const DIASF = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo'];
+const MESES = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
+const pad = n => String(n).padStart(2, '0');
+const ymd = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+const dm = d => pad(d.getDate()) + '/' + pad(d.getMonth() + 1);
+const parseKey = k => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d); };
+const hora = iso => new Date(iso).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', timeZone: TZ });
+const curto = iso => new Date(iso).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', timeZone: TZ }).replace(',', '');
+
+/* ================= navegação ================= */
+const VIEWS = ['calendario', 'posts', 'contas', 'pautas', 'logins'];
+const TITULOS = { calendario: 'Calendário', posts: 'Posts', contas: 'Contas do Instagram', pautas: 'Pautas', logins: 'Logins' };
+const permitidas = () => (admin() ? VIEWS : ['posts', 'contas']);
+function mostrar(v) {
+  const ok = permitidas();
+  if (!ok.includes(v)) v = ok[0];
+  $$('.view').forEach(s => {
+    s.hidden = s.id !== 'v-' + v;
+    s.classList.remove('view-in'); if (!s.hidden) { void s.offsetWidth; s.classList.add('view-in'); }
+  });
+  $$('[data-tab]').forEach(b => { b.hidden = !ok.includes(b.dataset.tab); b.setAttribute('aria-selected', String(b.dataset.tab === v)); });
+  $('#titulo').textContent = TITULOS[v] || '';
+  $('#admin-bar').hidden = !(admin() && (v === 'posts' || v === 'contas'));
+  history.replaceState(null, '', '#' + v);
+  const falha = e => toast(e.message, 'err');
+  if (v === 'calendario') Calendario.abrir().catch(falha);
+  if (v === 'posts') carregarPosts().catch(falha);
+  if (v === 'contas') carregarContas().catch(falha);
+  if (v === 'pautas') Pautas.carregar(true).catch(falha);
+  if (v === 'logins') carregarLogins().catch(falha);
+}
+$$('[data-tab]').forEach(b => b.addEventListener('click', () => mostrar(b.dataset.tab)));
+
+/* ================= posts e contas ================= */
+let filtroLogin = '', filtroStatus = 'todos', todosPosts = [], logins = [], contas = [];
+const qs = () => (admin() && filtroLogin ? '?usuario_id=' + filtroLogin : '');
+const STATUS_TXT = { agendado: 'Agendado · ainda não postado', publicando: 'Enviando ao Instagram…', publicado: 'Postado ✓ confirmado', erro: 'Erro · não foi postado', cancelado: 'Cancelado' };
+const CHIPS = [['todos', 'Todos'], ['agendado', 'Agendados'], ['publicado', 'Postados ✓'], ['erro', 'Com erro'], ['cancelado', 'Cancelados']];
+
+function aplicarPapel() {
+  $('#who-nome').textContent = eu.username;
+  $('#who-av').textContent = eu.username[0].toUpperCase();
+  $('#who-email').textContent = eu.email || eu.nome || '';
+  const b = $('#who-papel'); b.textContent = { admin: 'Admin', usuario: 'Usuário', leitor: 'Leitor' }[eu.papel] || eu.papel_nome; b.className = 'badge p-' + eu.papel;
+  $('#btn-conectar').hidden = !eu.pode_editar;
+  $('#btn-novo-post').hidden = !eu.pode_editar;
+  $('#hero-lbl').textContent = admin() ? 'Para postar hoje' : 'Posts agendados';
+  $('#hero-sub').textContent = admin() ? 'Calendário de postagens, pautas e Instagram num lugar só.'
+    : eu.papel === 'leitor' ? 'Acompanhe os posts agendados.' : 'Agende e acompanhe os seus posts.';
+  atualizarLinkConectar();
+}
+function atualizarLinkConectar() {
+  $('#btn-conectar').href = '/auth/instagram/login' + qs();
+  const alvo = logins.find(l => String(l.id) === filtroLogin);
+  $('#f-dica').textContent = filtroLogin
+    ? 'Novas contas conectadas agora vão para o login "' + (alvo ? alvo.username : '') + '".'
+    : 'Vendo todos os logins. Novas contas conectadas ficam no seu próprio login.';
+}
+async function carregarContas() { contas = await api('/contas' + qs()); renderContas(); }
+function renderContas() {
+  const box = $('#contas'); box.replaceChildren();
+  if (!contas.length) {
+    box.append(h('p', { class: 'muted' }, eu.pode_editar ? 'Nenhuma conta conectada ainda. Clique em "Conectar conta".' : 'Nenhuma conta disponível para este login.'));
+    return;
+  }
+  for (const c of contas) {
+    let sub = c.ativa ? (c.token_expira_em ? 'Conexão válida até ' + fmt(c.token_expira_em, true) : 'Conectada') : 'Desconectada';
+    if (admin() && c.dono) sub += ' · login: ' + c.dono;
+    const dono = (logins.find(l => l.username === c.dono) || {}).id;
+    box.append(h('div', { class: 'conta' },
+      h('div', { class: 'avatar' }, (c.username[0] || '?').toUpperCase()),
+      h('div', { class: 'conta-info' }, h('strong', {}, '@' + c.username), h('span', { class: 'muted small' }, sub)),
+      !eu.pode_editar ? null : c.ativa
+        ? h('button', { class: 'btn-link', type: 'button', onclick: () => desconectar(c) }, 'Desconectar')
+        : h('a', { class: 'btn-link', href: '/auth/instagram/login' + (admin() && dono ? '?usuario_id=' + dono : '') }, 'Reconectar')));
+  }
+}
+async function desconectar(c) {
+  if (!confirm('Desconectar @' + c.username + '? Os posts agendados dessa conta serão cancelados.')) return;
+  try { await api('/contas/' + c.id, { method: 'DELETE' }); toast('Conta desconectada.'); await Promise.all([carregarContas(), carregarPosts()]); }
+  catch (e) { toast(e.message, 'err'); }
+}
+async function carregarPosts() { todosPosts = await api('/posts' + qs()); renderPosts(); }
+function renderPosts() {
+  if (!admin()) $('#hero-n').textContent = todosPosts.filter(p => p.status === 'agendado').length;
+  const cont = k => k === 'todos' ? todosPosts.length : todosPosts.filter(p => p.status === k).length;
+  $('#chips').replaceChildren(...CHIPS.map(([k, nome]) => h('button', {
+    class: 'chip', type: 'button', 'aria-pressed': String(filtroStatus === k),
+    onclick: () => { filtroStatus = k; renderPosts(); } }, nome + ' (' + cont(k) + ')')));
+  const posts = filtroStatus === 'todos' ? todosPosts : todosPosts.filter(p => p.status === filtroStatus);
+  const box = $('#posts'); box.replaceChildren();
+  if (!posts.length) { box.append(h('p', { class: 'muted' }, todosPosts.length ? 'Nenhum post com esse status.' : 'Nenhum post ainda.')); return; }
+  for (const p of posts) {
+    let meta = '@' + p.conta + (admin() && p.dono ? ' (' + p.dono + ')' : '') + ' · ' + fmt(p.agendado_para) + (p.cliente ? ' · cliente: ' + p.cliente : '');
+    box.append(h('div', { class: 'post' },
+      h('img', { src: p.imagem_url, alt: '', loading: 'lazy' }),
+      h('div', { class: 'post-info' },
+        h('div', { class: 'cap' }, p.legenda || '(sem descrição)'),
+        h('div', { class: 'muted small' }, meta),
+        p.erro ? h('div', { class: 'small', style: 'color:var(--err)' }, p.erro) : null,
+        p.status === 'publicado' && p.confirmado_em ? h('div', { class: 'muted small' }, 'Confirmado pelo Instagram em ' + fmt(p.confirmado_em)) : null),
+      h('div', { class: 'post-side' },
+        h('span', { class: 'badge s-' + p.status }, STATUS_TXT[p.status] || p.status),
+        p.permalink ? h('a', { class: 'btn-link', href: p.permalink, target: '_blank', rel: 'noopener' }, 'Ver no Instagram') : null,
+        p.status === 'agendado' && eu.pode_editar ? h('button', { class: 'btn-link', type: 'button', onclick: () => cancelar(p.id) }, 'Cancelar agendamento') : null)));
+  }
+}
+async function cancelar(id) {
+  if (!confirm('Cancelar este post agendado?')) return;
+  try { await api('/posts/' + id, { method: 'DELETE' }); toast('Agendamento cancelado.'); carregarPosts(); Calendario.recarregar(); }
+  catch (e) { toast(e.message, 'err'); }
+}
+function renderFiltroLogin() {
+  const sel = $('#f-login');
+  sel.replaceChildren(h('option', { value: '' }, 'Todos os logins'));
+  for (const l of logins.filter(l => l.papel !== 'leitor')) sel.append(h('option', { value: l.id }, l.username + ' · ' + l.papel_nome));
+  sel.value = filtroLogin; atualizarLinkConectar();
+}
+$('#f-login').addEventListener('change', async e => {
+  filtroLogin = e.target.value; atualizarLinkConectar();
+  try { await Promise.all([carregarContas(), carregarPosts()]); } catch (err) { toast(err.message, 'err'); }
+});
+$('#btn-novo-post').addEventListener('click', () => Postar.abrirAvulso());
+
+/* ================= calendário ================= */
+const Calendario = (function () {
+  const GRUPOS = { atraso: ['atrasado', 'erro'], falta: ['hoje', 'apostar', 'falta_criar'], agenda: ['agendado', 'publicando'], feito: ['postado', 'manual'] };
+  const NOME = { apostar: 'A postar', hoje: 'Postar hoje', atrasado: 'Atrasado', erro: 'Erro', agendado: 'Agendado', publicando: 'Enviando…', postado: 'Postado ✓', manual: 'Postado', falta_criar: 'Falta criar' };
+  const PENDENTES = ['atrasado', 'erro', 'hoje', 'apostar', 'falta_criar'];
+  let clientes = [], slots = {}, reservadas = {}, contasAll = [], vy = 0, vm = 0, sel = 0, filtro = null, todayKey = '', pronto = false, sugs = {}, req = 0, nPub = 0, semPub = '';
+  const g = id => document.getElementById(id);
+
+  function weeksOf(y, m) {
+    const first = new Date(y, m, 1), last = new Date(y, m + 1, 0), dow = (first.getDay() + 6) % 7;
+    let start = new Date(y, m, 1 - dow); const out = [];
+    while (start <= last) {
+      const w = []; for (let i = 0; i < 7; i++) w.push(new Date(start.getFullYear(), start.getMonth(), start.getDate() + i));
+      out.push(w); start = new Date(start.getFullYear(), start.getMonth(), start.getDate() + 7);
+    }
+    return out;
+  }
+  const semana = () => weeksOf(vy, vm)[sel];
+  const grupoDe = k => Object.keys(GRUPOS).find(x => GRUPOS[x].indexOf(k) > -1);
+
+  /* estado de um dia. "postado" só existe se o Instagram confirmou (post 'publicado') ou se foi marcado à mão */
+  function estado(c, key, i) {
+    const s = (slots[c.id] || {})[key] || {}, p = s.post;
+    if (p) {
+      if (p.status === 'publicado') return { k: 'postado', p, sub: p.confirmado_em ? hora(p.confirmado_em) : '' };
+      if (p.status === 'publicando') return { k: 'publicando', p, sub: 'aguarde' };
+      if (p.status === 'agendado') return { k: 'agendado', p, sub: curto(p.agendado_para) };
+      if (p.status === 'erro') return { k: 'erro', p, sub: 'tentar de novo' };
+    }
+    if (s.manual === 'falta_criar') return { k: 'falta_criar', sub: 'conteúdo pendente' };
+    if (s.manual === 'a_postar') return { k: 'apostar', sub: 'pronto para postar' };
+    if (s.manual) return { k: 'manual', sub: 'à mão' };
+    if (c.dias.indexOf(i) < 0) return { k: 'nd' };
+    // Todo dia de postagem começa como conteúdo pendente de criação. O estado
+    // só muda quando há um post, erro, agendamento ou marcação manual.
+    return { k: 'falta_criar', sub: 'conteúdo pendente' };
+  }
+  function calcSugestoes() {
+    sugs = {}; const W = semana();
+    clientes.forEach(c => {
+      const gr = Pautas.grupo(c.nome); if (!gr) return;
+      const usados = new Set(reservadas[c.id] || []);
+      W.forEach((d, i) => {
+        const key = ymd(d); if (PENDENTES.indexOf(estado(c, key, i).k) < 0) return;
+        const p = gr.itens.find(x => !x.usada && !usados.has(x.k));
+        if (p) { usados.add(p.k); sugs[c.id + '|' + key] = p; }
+      });
+    });
+  }
+  function render() {
+    const weeks = weeksOf(vy, vm); if (sel >= weeks.length) sel = weeks.length - 1;
+    const W = weeks[sel];
+    g('cal-mes').textContent = MESES[vm] + ' de ' + vy;
+    g('cal-sem').innerHTML = weeks.map((w, i) => '<button class="wk" role="tab" data-w="' + i + '" aria-selected="' + (i === sel) + '">Semana ' + (i + 1) + '<small>' + dm(w[0]) + ' – ' + dm(w[6]) + '</small></button>').join('');
+    calcSugestoes();
+    const T = { atraso: 0, falta: 0, agenda: 0, feito: 0 };
+    let th = '<th class="l">Cliente</th>';
+    W.forEach((d, i) => { th += '<th class="' + (i > 4 ? 'we ' : '') + (ymd(d) === todayKey ? 'today' : '') + '">' + DIAS[i] + '<small>' + dm(d) + '</small></th>'; });
+    g('cal-thead').innerHTML = th + '<th class="l">Feitos na semana</th>';
+    let html = '', hoje = 0;
+    clientes.forEach(c => {
+      let tot = 0, fei = 0, cells = '';
+      W.forEach((d, i) => {
+        const key = ymd(d), e = estado(c, key, i), gr = grupoDe(e.k);
+        if (gr) T[gr]++;
+        if (e.k === 'hoje' && key === todayKey) hoje++;
+        if (c.dias.indexOf(i) > -1) { tot++; if (e.k === 'postado' || e.k === 'manual') fei++; }
+        if (e.k === 'nd') { cells += '<td><button type="button" class="cell c-nd" disabled aria-label="' + esc(c.nome) + ', ' + DIASF[i] + ': sem post neste dia">–</button></td>'; return; }
+        cells += '<td><button type="button" class="cell c-' + e.k + (filtro && gr !== filtro ? ' dimmed' : '') + '" data-c="' + c.id + '" data-k="' + key + '" aria-label="' + esc(c.nome) + ', ' + DIASF[i] + ' ' + dm(d) + ': ' + NOME[e.k] + '. Clique para abrir.">' + NOME[e.k] + (e.sub ? '<small>' + esc(e.sub) + '</small>' : '') + '</button></td>';
+      });
+      const pct = tot ? Math.round(fei / tot * 100) : 0;
+      html += '<tr class="' + (tot && fei === tot ? 'done' : '') + '"><td class="name">' + esc(c.nome) + '<button type="button" class="nm-b" data-pauta="' + esc(c.nome) + '">Pautas</button>' +
+        '<span class="conta-tag' + (c.conta ? '' : ' sem') + '">' + (c.conta ? '@' + esc(c.conta) : 'sem conta do Instagram vinculada') + '</span></td>' + cells +
+        '<td class="prog"><div class="bar"><i style="width:' + pct + '%"></i></div><div class="ptxt">' + (tot ? fei + ' de ' + tot + ' postados' : 'sem dias de postagem') + '</div></td></tr>';
+    });
+    g('cal-tbody').innerHTML = html || '<tr><td colspan="9" class="empty">Nenhum cliente ainda. Use “Editar clientes e dias”.</td></tr>';
+    for (const k in T) g('s-' + k).textContent = T[k];
+    $$('#cal-stats .stat').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === filtro)));
+    /* o que falta postar */
+    const L = [];
+    W.forEach((d, i) => clientes.forEach(c => { const key = ymd(d), e = estado(c, key, i); if (PENDENTES.indexOf(e.k) > -1) L.push({ c, d, i, key, e }); }));
+    const lista = filtro === 'atraso' || filtro === 'falta' ? L.filter(x => GRUPOS[filtro].indexOf(x.e.k) > -1) : L;
+    g('cal-pend').innerHTML = lista.length ? lista.map(x => {
+      const s = sugs[x.c.id + '|' + x.key], gr = Pautas.grupo(x.c.nome);
+      return '<div class="pend"><div class="pd">' + DIAS[x.i] + '<small>' + dm(x.d) + '</small></div><div class="pc">' + esc(x.c.nome) + '</div>' +
+        '<span class="tag c-' + x.e.k + '">' + NOME[x.e.k] + '</span>' +
+        '<div class="pt2">' + (s ? 'Pauta sugerida: <b>' + esc(s.t) + '</b>' : gr ? 'Todas as pautas deste cliente já foram usadas.' : 'Sem pauta cadastrada para este cliente.') + '</div>' +
+        '<button type="button" class="btn pri" data-c="' + x.c.id + '" data-k="' + x.key + '">' + (x.e.k === 'erro' ? 'Tentar de novo' : 'Postar') + '</button></div>';
+    }).join('') : '<div class="nada">' + (L.length ? 'Nada nesta categoria.' : (clientes.some(c => c.dias.length) ? 'Tudo certo: nada pendente nesta semana ✓' : 'Nenhum dia de postagem cadastrado.')) + '</div>';
+    if (W.some(d => ymd(d) === todayKey)) g('hero-n').textContent = hoje;
+  }
+  async function carregar() {
+    const W = semana(), n = ++req;
+    const r = await api('/calendario?inicio=' + ymd(W[0]) + '&fim=' + ymd(W[6]));
+    if (n !== req) return;
+    clientes = r.clientes; slots = r.slots; reservadas = r.reservadas;
+    /* quando o Instagram confirma um post, a pauta dele passa a "usada": atualiza as pautas em memória */
+    const np = Object.values(slots).reduce((a, m) => a + Object.values(m).filter(s => s.post && s.post.status === 'publicado').length, 0), kw = ymd(W[0]);
+    if (kw !== semPub) { semPub = kw; nPub = np; }
+    else if (np !== nPub) { nPub = np; Pautas.carregar(true).then(render).catch(() => {}); }
+    render(); Postar.atualizar();
+  }
+  function irHoje() {
+    const now = new Date(); todayKey = ymd(now); vy = now.getFullYear(); vm = now.getMonth(); sel = 0; filtro = null;
+    weeksOf(vy, vm).forEach((w, i) => { if (w.some(d => ymd(d) === todayKey)) sel = i; });
+    return carregar();
+  }
+  function bind() {
+    const mes = n => () => { const d = new Date(vy, vm + n, 1); vy = d.getFullYear(); vm = d.getMonth(); sel = 0; filtro = null; carregar().catch(e => toast(e.message, 'err')); };
+    g('cal-prev').onclick = mes(-1); g('cal-next').onclick = mes(1);
+    g('cal-hoje').onclick = () => irHoje().catch(e => toast(e.message, 'err'));
+    g('cal-sem').onclick = e => { const b = e.target.closest('.wk'); if (!b) return; sel = +b.dataset.w; carregar().catch(er => toast(er.message, 'err')); };
+    g('cal-stats').onclick = e => { const b = e.target.closest('.stat'); if (!b) return; filtro = filtro === b.dataset.f ? null : b.dataset.f; render(); };
+    g('cal-tbody').onclick = e => {
+      const b = e.target.closest('button'); if (!b || b.disabled) return;
+      if (b.dataset.pauta !== undefined) { Pautas.abrirCliente(b.dataset.pauta); return; }
+      if (b.dataset.c) Postar.abrir(+b.dataset.c, b.dataset.k);
+    };
+    g('cal-pend').onclick = e => { const b = e.target.closest('button[data-c]'); if (b) Postar.abrir(+b.dataset.c, b.dataset.k); };
+    g('cal-clientes').onclick = () => Clientes.abrir().catch(e => toast(e.message, 'err'));
+    /* atualiza sozinho: o status muda quando o Instagram confirma */
+    setInterval(() => { if (!g('v-calendario').hidden && !document.hidden) carregar().catch(() => {}); }, 6000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && !g('v-calendario').hidden) { if (ymd(new Date()) !== todayKey) irHoje().catch(() => {}); else carregar().catch(() => {}); } });
+  }
+  async function abrir() {
+    if (!pronto) {
+      try { await Pautas.carregar(); } catch {}
+      bind(); pronto = true; await irHoje(); return;
+    }
+    await carregar();
+  }
+  async function listaContas() { try { contasAll = await api('/contas'); } catch {} return contasAll; }
+  function slot(cid, key) {
+    const c = clientes.find(x => x.id === cid); if (!c) return null;
+    const i = (parseKey(key).getDay() + 6) % 7;
+    return { c, i, e: estado(c, key, i), sug: sugs[cid + '|' + key] || null };
+  }
+  return { abrir, recarregar: () => (pronto ? carregar() : Promise.resolve()), slot, contas: listaContas, clientes: () => clientes };
+})();
+
+/* ================= janela de postar ================= */
+const Postar = (function () {
+  const el = id => document.getElementById(id);
+  const FORM_K = ['hoje', 'apostar', 'atrasado', 'erro', 'falta_criar', 'avulso'];
+  let ctx = null, arquivo = null;
+  const iso = d => ymd(d) + 'T' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+  const textoPauta = p => (p.d ? p.t + '\n\n' + p.d : p.t);
+
+  async function abrir(cid, key) {
+    if (!Calendario.slot(cid, key)) return;
+    ctx = { cid, key, avulso: false, k: null };
+    await Calendario.contas(); desenhar(); el('dlg-postar').showModal();
+  }
+  async function abrirAvulso() {
+    ctx = { avulso: true, k: null };
+    if (admin()) await Calendario.contas(); desenhar(); el('dlg-postar').showModal();
+  }
+  function aviso(k, e) {
+    const p = e && e.p, A = {
+      hoje: ['Falta postar hoje', 'Escolha a foto e a descrição abaixo e poste agora ou agende.'],
+      apostar: ['Este dia ainda vai precisar de post', 'Você já pode deixar o post pronto e agendado.'],
+      atrasado: ['Atrasado: este dia já passou sem post', 'Poste agora ou agende para um próximo horário.'],
+      erro: ['Não foi postado: houve um erro', (p && p.erro ? p.erro + '. ' : '') + 'Confira a conta e tente de novo abaixo.'],
+      agendado: ['Agendado para ' + (p ? curto(p.agendado_para) : '') + ' · ainda NÃO foi postado', 'Vira “Postado ✓” só depois que o Instagram confirmar a publicação.'],
+      publicando: ['Enviando para o Instagram…', 'Ainda NÃO está postado. Esta janela atualiza sozinha quando o Instagram confirmar.'],
+      postado: ['Postado e confirmado pelo Instagram', p && p.confirmado_em ? 'Confirmado em ' + curto(p.confirmado_em) + ' · conta @' + p.conta : ''],
+      manual: ['Marcado como postado à mão', 'Este post foi feito fora do sistema; o Instagram não confirmou.'],
+      falta_criar: ['Falta criar', 'Este conteúdo foi marcado como pendente de criação antes de poder postar.'],
+      avulso: ['Novo post', 'Escolha foto, descrição, conta e quando postar.']
+    }[k];
+    const box = el('pz-aviso'); box.className = 'pz-aviso' + (k === 'avulso' ? '' : ' c-' + k);
+    box.replaceChildren(h('b', {}, A[0]), A[1]);
+    if (k === 'postado' && p && p.permalink) box.append(' ', h('a', { href: p.permalink, target: '_blank', rel: 'noopener' }, 'Ver no Instagram'));
+  }
+  function desenhar() {
+    let e = null, c = null, i = 0, sug = null;
+    if (!ctx.avulso) { const s = Calendario.slot(ctx.cid, ctx.key); if (!s) { el('dlg-postar').close(); return; } c = s.c; e = s.e; i = s.i; sug = s.sug; }
+    const k = ctx.avulso ? 'avulso' : e.k, mudou = k !== ctx.k;
+    Object.assign(ctx, { k, e, c, sug });
+    el('pz-titulo').textContent = ctx.avulso ? 'Novo post avulso' : c.nome;
+    el('pz-sub').textContent = ctx.avulso ? 'Post sem cliente do calendário' : DIASF[i] + ', ' + dm(parseKey(ctx.key)) + ' · ' + (c.conta ? 'conta @' + c.conta : 'sem conta vinculada');
+    aviso(k, e);
+    const p = e && e.p, comPost = ['postado', 'agendado', 'publicando', 'erro'].indexOf(k) > -1 && p;
+    el('pz-resumo').hidden = !comPost;
+    if (comPost) el('pz-resumo').replaceChildren(h('img', { src: p.imagem_url, alt: 'Foto do post' }), h('p', {}, p.legenda || '(sem descrição)'));
+    const mostraForm = FORM_K.indexOf(k) > -1;
+    el('pz-form').hidden = !mostraForm;
+    if (mostraForm && mudou) prepararForm();
+    /* ações extras conforme o estado */
+    const x = el('pz-extra'); x.replaceChildren();
+    if (k === 'agendado') x.append(h('button', { class: 'btn perigo', type: 'button', onclick: cancelarAgendamento }, 'Cancelar o agendamento'));
+    if (k === 'manual') x.append(h('p', {}, 'Se isto foi um engano, você pode voltar o dia para “Falta criar”.'), h('button', { class: 'btn', type: 'button', onclick: () => marcar(null) }, 'Desmarcar (voltar para Falta criar)'));
+    if (k === 'falta_criar') x.append(h('p', {}, 'Quando o conteúdo estiver pronto, marque este dia como “A postar” ou como postado.'), h('button', { class: 'btn', type: 'button', onclick: () => marcar('a_postar') }, 'Marcar como A postar'), h('button', { class: 'btn', type: 'button', onclick: () => marcar('postado') }, 'Marcar como postado à mão'));
+    if (['hoje', 'apostar', 'atrasado', 'erro'].indexOf(k) > -1) x.append(h('p', {}, 'Altere este dia manualmente, se necessário.'), h('button', { class: 'btn', type: 'button', onclick: () => marcar('falta_criar') }, 'Marcar como “Falta criar”'), h('button', { class: 'btn', type: 'button', onclick: () => marcar('postado') }, 'Marcar como postado à mão'));
+    x.hidden = !x.childNodes.length;
+  }
+  async function prepararForm() {
+    arquivo = null; el('pz-arq').value = ''; el('pz-prev').hidden = true; el('pz-vazio').hidden = false; el('pz-erro').hidden = true;
+    const lista = (admin() ? await Calendario.contas() : contas).filter(a => a.ativa);
+    const sc = el('pz-conta'); sc.replaceChildren();
+    if (!lista.length) sc.append(h('option', { value: '' }, 'Nenhuma conta conectada'));
+    else {
+      if (!ctx.avulso && !ctx.c.conta_id) sc.append(h('option', { value: '' }, 'Escolha a conta…'));
+      lista.forEach(a => sc.append(h('option', { value: a.id }, '@' + a.username + (admin() && a.dono ? ' · ' + a.dono : ''))));
+      if (!ctx.avulso && ctx.c.conta_id && lista.some(a => a.id === ctx.c.conta_id)) sc.value = ctx.c.conta_id;
+    }
+    el('pz-vinc-box').hidden = ctx.avulso || !!ctx.c.conta_id; el('pz-vinc').checked = true;
+    const gr = ctx.avulso ? null : Pautas.grupo(ctx.c.nome); ctx.gr = gr;
+    el('pz-pauta-box').hidden = !gr;
+    let p0 = null, prev = ctx.e && ctx.e.p;
+    if (gr) {
+      const sp = el('pz-pauta'); sp.replaceChildren(h('option', { value: '' }, 'Escrever sem usar pauta'));
+      gr.itens.forEach((q, n) => sp.append(h('option', { value: q.k }, (n + 1) + '. ' + (q.t.length > 60 ? q.t.slice(0, 60) + '…' : q.t) + (q.usada ? ' ✓ usada' : ''))));
+      p0 = (prev && prev.pauta_chave && gr.itens.find(q => q.k === prev.pauta_chave)) || ctx.sug;
+      sp.value = p0 ? p0.k : '';
+    }
+    el('pz-leg').value = prev && prev.legenda ? prev.legenda : (p0 ? textoPauta(p0) : '');
+    contar();
+    document.querySelector('input[name=pz-quando][value=agora]').checked = true; trocarQuando();
+  }
+  function contar() { const n = el('pz-leg').value.length; el('pz-cont').textContent = n + ' / 2200'; el('pz-cont').classList.toggle('over', n > 2200); }
+  function dataPadrao() {
+    const now = new Date();
+    if (!ctx.avulso) { const alvo = parseKey(ctx.key); alvo.setHours(9, 0, 0, 0); if (alvo > now) return alvo; }
+    const x = new Date(now.getTime() + 30 * 60000); x.setMinutes(Math.ceil(x.getMinutes() / 15) * 15, 0, 0); return x;
+  }
+  function trocarQuando() {
+    const ag = document.querySelector('input[name=pz-quando]:checked').value === 'agendar';
+    el('pz-data-box').hidden = !ag; el('pz-enviar').textContent = ag ? 'Agendar post' : 'Postar agora';
+    if (ag) { el('pz-data').min = iso(new Date()); if (!el('pz-data').value) el('pz-data').value = iso(dataPadrao()); }
+  }
+  function escolher(f) {
+    const erro = m => { el('pz-erro').textContent = m; el('pz-erro').hidden = false; };
+    el('pz-erro').hidden = true;
+    if (!f) return;
+    if (['image/jpeg', 'image/png'].indexOf(f.type) < 0) return erro('Use uma foto JPEG ou PNG.');
+    if (f.size > MAX_MB * 1024 * 1024) return erro('A foto passa de ' + MAX_MB + ' MB.');
+    arquivo = f; el('pz-prev').src = URL.createObjectURL(f); el('pz-prev').hidden = false; el('pz-vazio').hidden = true;
+  }
+  async function marcar(status) {
+    try {
+      await jsend('/calendario/' + ctx.cid + '/' + ctx.key + '/manual', { status }, 'PUT');
+      const msg = status === 'postado' ? 'Dia marcado como postado à mão.' : status === 'a_postar' ? 'Dia marcado como “A postar”.' : status === 'falta_criar' ? 'Dia marcado como “Falta criar”.' : 'Dia voltou para “Falta criar”.';
+      toast(msg); await Calendario.recarregar();
+      if (status === 'postado') el('dlg-postar').close(); else desenhar();
+    } catch (e) { toast(e.message, 'err'); }
+  }
+  async function cancelarAgendamento() {
+    if (!confirm('Cancelar este agendamento? O dia volta para “a postar”.')) return;
+    try { await api('/posts/' + ctx.e.p.id, { method: 'DELETE' }); toast('Agendamento cancelado.'); await Calendario.recarregar(); carregarPosts().catch(() => {}); } catch (e) { toast(e.message, 'err'); }
+  }
+  el('pz-arq').addEventListener('change', e => escolher(e.target.files[0]));
+  const drop = el('pz-drop');
+  ['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('over'); }));
+  ['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove('over'); }));
+  drop.addEventListener('drop', e => escolher(e.dataTransfer.files[0]));
+  el('pz-leg').addEventListener('input', contar);
+  el('pz-pauta').addEventListener('change', e => { const q = ctx.gr && ctx.gr.itens.find(x => x.k === e.target.value); if (q) { el('pz-leg').value = textoPauta(q); contar(); } });
+  $$('input[name=pz-quando]').forEach(r => r.addEventListener('change', trocarQuando));
+  el('pz-x').addEventListener('click', () => el('dlg-postar').close());
+  el('pz-cancelar').addEventListener('click', () => el('dlg-postar').close());
+  el('dlg-postar').addEventListener('close', () => { ctx = null; });
+  el('pz-form').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const erro = m => { el('pz-erro').textContent = m; el('pz-erro').hidden = false; };
+    el('pz-erro').hidden = true;
+    if (!arquivo) return erro('Escolha a foto do post.');
+    const conta = el('pz-conta').value; if (!conta) return erro('Escolha a conta do Instagram.');
+    const leg = el('pz-leg').value.trim(); if (leg.length > 2200) return erro('A descrição passa de 2200 caracteres.');
+    const ag = document.querySelector('input[name=pz-quando]:checked').value === 'agendar';
+    let quando = '';
+    if (ag) { quando = el('pz-data').value; if (!quando) return erro('Escolha a data e a hora.'); if (new Date(quando) <= new Date()) return erro('Escolha um horário no futuro.'); }
+    const fd = new FormData(); fd.append('conta_id', conta); fd.append('legenda', leg); fd.append('imagem', arquivo, arquivo.name);
+    if (quando) fd.append('agendado_para', quando);
+    if (!ctx.avulso) {
+      fd.append('cliente_id', ctx.c.id); fd.append('dia', ctx.key);
+      const pk = el('pz-pauta').value; if (pk && ctx.gr) { fd.append('pauta_grupo', ctx.gr.id); fd.append('pauta_chave', pk); }
+    }
+    const btn = el('pz-enviar'), txt = btn.textContent; btn.disabled = true; btn.textContent = 'Enviando…';
+    try {
+      await api('/posts', { method: 'POST', body: fd });
+      if (!ctx.avulso && !ctx.c.conta_id && el('pz-vinc').checked) await jsend('/clientes/' + ctx.c.id, { conta_id: +conta }, 'PATCH');
+      toast(ag ? 'Post agendado. Só vira “Postado” depois que o Instagram confirmar.' : 'Enviando ao Instagram… o dia vira “Postado ✓” quando for confirmado.');
+      el('dlg-postar').close();
+      await Calendario.recarregar(); carregarPosts().catch(() => {});
+    } catch (e) { erro(e.message); }
+    finally { btn.disabled = false; btn.textContent = txt; }
+  });
+  function atualizar() {
+    if (!ctx || ctx.avulso || !el('dlg-postar').open) return;
+    const s = Calendario.slot(ctx.cid, ctx.key);
+    if (s && s.e.k !== ctx.k) desenhar();
+  }
+  return { abrir, abrirAvulso, atualizar };
+})();
+
+/* ================= editar clientes ================= */
+const Clientes = (function () {
+  const el = id => document.getElementById(id);
+  let lista = [], cts = [];
+  const falha = e => toast(e.message, 'err');
+  async function salvar(id, corpo) {
+    try { await jsend('/clientes/' + id, corpo, 'PATCH'); await Calendario.recarregar(); } catch (e) { falha(e); await recarregar(); }
+  }
+  function opcoesConta(sel) {
+    const s = h('select', { 'aria-label': 'Conta do Instagram' }, h('option', { value: '' }, 'Sem conta vinculada'));
+    cts.filter(a => a.ativa).forEach(a => s.append(h('option', { value: a.id }, '@' + a.username + (a.dono ? ' · ' + a.dono : ''))));
+    s.value = sel || ''; return s;
+  }
+  function diasBox(sel, onchange) {
+    const box = h('div', { class: 'dchk' });
+    DIAS.forEach((n, i) => { const cb = h('input', { type: 'checkbox', value: i }); cb.checked = sel.indexOf(i) > -1; cb.addEventListener('change', onchange); box.append(h('label', {}, cb, ' ' + n)); });
+    return box;
+  }
+  const lerDias = box => [...box.querySelectorAll('input:checked')].map(i => +i.value);
+  function desenhar() {
+    const box = el('cl-lista'); box.replaceChildren();
+    for (const c of lista) {
+      const nome = h('input', { type: 'text', value: c.nome, 'aria-label': 'Nome do cliente', maxlength: 100 });
+      const dias = diasBox(c.dias, () => salvar(c.id, { dias: lerDias(dias) }));
+      const conta = opcoesConta(c.conta_id);
+      nome.addEventListener('change', () => { if (nome.value.trim()) salvar(c.id, { nome: nome.value.trim() }); else nome.value = c.nome; });
+      conta.addEventListener('change', () => salvar(c.id, { conta_id: conta.value ? +conta.value : null }));
+      box.append(h('div', { class: 'cl-row' }, nome, conta, dias,
+        h('button', { class: 'btn perigo', type: 'button', onclick: async () => {
+          if (!confirm('Remover ' + c.nome + ' do calendário? Os posts antigos continuam salvos.')) return;
+          try { await api('/clientes/' + c.id, { method: 'DELETE' }); await recarregar(); await Calendario.recarregar(); } catch (e) { falha(e); } } }, 'Apagar cliente')));
+    }
+    if (!lista.length) box.append(h('p', { class: 'muted' }, 'Nenhum cliente. Adicione abaixo.'));
+    const cs = el('cl-conta'); cs.replaceChildren(h('option', { value: '' }, 'Sem conta vinculada'));
+    cts.filter(a => a.ativa).forEach(a => cs.append(h('option', { value: a.id }, '@' + a.username)));
+  }
+  async function recarregar() { [lista, cts] = await Promise.all([api('/clientes'), Calendario.contas()]); desenhar(); }
+  async function abrir() { await recarregar(); el('dlg-clientes').showModal(); }
+  el('cl-dias').append(...DIAS.map((n, i) => h('label', {}, h('input', { type: 'checkbox', value: i }), ' ' + n)));
+  el('cl-add').addEventListener('submit', async e => {
+    e.preventDefault();
+    const nome = el('cl-nome').value.trim(); if (!nome) return toast('Escreva o nome do cliente.', 'err');
+    try {
+      await jsend('/clientes', { nome, dias: lerDias(el('cl-dias')), conta_id: el('cl-conta').value ? +el('cl-conta').value : null });
+      el('cl-nome').value = ''; el('cl-dias').querySelectorAll('input').forEach(i => { i.checked = false; });
+      toast('Cliente adicionado.'); await recarregar(); await Calendario.recarregar();
+    } catch (err) { falha(err); }
+  });
+  el('cl-fechar').addEventListener('click', () => el('dlg-clientes').close());
+  return { abrir };
+})();
+
+/* ================= pautas ================= */
+const Pautas = (function () {
+  let G = [], sel = 0, filtro = 'todas', pend = Promise.resolve(), carregado = false;
+  const usadas = gr => gr.itens.filter(i => i.usada).length;
+  async function carregar(force) { if (carregado && !force) { sync(); return; } G = await api('/pautas'); carregado = true; render(); }
+  function render() {
+    $('#pt-tabs').innerHTML = G.map((gr, i) => '<button class="ct" role="tab" data-g="' + i + '" aria-selected="' + (i === sel) + '">' + esc(gr.n) + '<small></small></button>').join('');
+    if (sel >= G.length) sel = Math.max(0, G.length - 1);
+    const gr = G[sel];
+    if (!gr) { $('#pt-panel').innerHTML = '<div class="empty">Nenhum cliente com pautas ainda. Use <b>+ Novo cliente</b> ou <b>Subir pautas</b> para começar.</div>'; return; }
+    let html = '<div class="lib-bar"><div class="meter"><div class="bar"><i></i></div><span id="pt-sum"></span></div><div class="seg" role="group" aria-label="Filtrar pautas">' +
+      [['todas', 'Todas'], ['pend', 'Pendentes'], ['usadas', 'Usadas']].map(f => '<button type="button" data-f="' + f[0] + '" aria-pressed="' + (filtro === f[0]) + '">' + f[1] + '</button>').join('') + '</div>' +
+      '<button class="btn" type="button" data-act="docx">Exportar DOCX deste cliente</button><button class="btn" type="button" data-act="clear">Desmarcar todas deste cliente</button></div>' +
+      '<div class="pt-manage"><button class="btn pri" type="button" data-act="nova">+ Nova pauta</button><button class="btn" type="button" data-act="importar-cli">Subir pautas</button><button class="btn" type="button" data-act="renomear">Renomear cliente</button><button class="btn perigo" type="button" data-act="apagar-cli">Excluir cliente</button>' +
+      '<span class="pt-hint">' + (gr.original ? 'O DOCX exportado é o arquivo original, com as pautas usadas em amarelo.' : 'Cliente com pautas editadas: o DOCX exportado é gerado novo, com as usadas em amarelo.') + '</span></div>' +
+      (gr.itens.length ? '' : '<div class="empty">Este cliente ainda não tem pautas. Use <b>+ Nova pauta</b> ou <b>Subir pautas</b>.</div>') + '<div id="pt-list">';
+    gr.itens.forEach((p, i) => {
+      html += '<article class="pi" data-i="' + i + '"><div class="pn">' + (i + 1) + '</div><h3 class="pt"><span>' + esc(p.t) + '</span></h3>' +
+        '<div class="prow"><label class="chk"><input type="checkbox" data-chk="' + i + '"> Utilizada</label><span class="nx" hidden>Próxima</span></div>' +
+        '<div><details><summary>Ver descrição</summary><p class="pdesc">' + esc(p.d || '(sem descrição na pauta)') + '</p></details>' +
+        (p.x ? '<details><summary>Detalhes</summary><p class="pdesc">' + esc(p.x) + '</p></details>' : '') +
+        '<div class="pact"><button type="button" class="btn" data-copy="t" data-i="' + i + '">Copiar título</button><button type="button" class="btn" data-copy="d" data-i="' + i + '">Copiar descrição</button><button type="button" class="btn" data-copy="a" data-i="' + i + '">Copiar tudo</button><button type="button" class="btn" data-edit="' + i + '">Editar</button><button type="button" class="btn perigo" data-del="' + i + '">Excluir</button></div></div></article>';
+    });
+    $('#pt-panel').innerHTML = html + '</div>';
+    sync();
+  }
+  function sync() {
+    const tabs = $$('#pt-tabs .ct');
+    if (!G[sel]) return;
+    G.forEach((gr, i) => { tabs[i].querySelector('small').textContent = usadas(gr) + ' de ' + gr.itens.length + ' usadas'; });
+    const gr = G[sel], u = usadas(gr), first = gr.itens.findIndex(p => !p.usada);
+    $$('#pt-list .pi').forEach((el, i) => {
+      const on = gr.itens[i].usada;
+      el.classList.toggle('used', on); el.querySelector('[data-chk]').checked = on;
+      el.querySelector('.nx').hidden = i !== first;
+      el.hidden = (filtro === 'usadas' && !on) || (filtro === 'pend' && on);
+    });
+    $('#pt-sum').textContent = u + ' de ' + gr.itens.length + ' usadas' + (first >= 0 ? ' · próxima: nº ' + (first + 1) : ' · todas usadas');
+    $('#pt-panel .bar i').style.width = (gr.itens.length ? Math.round(u / gr.itens.length * 100) : 0) + '%';
+  }
+  function salvar(gr, p, usada) {
+    p.usada = usada;
+    pend = pend.then(() => jsend('/pautas/' + gr.id + '/' + p.k, { usada }, 'PUT')).catch(e => toast('Não consegui salvar a marcação: ' + e.message, 'err'));
+  }
+  async function baixar(url, padrao) {
+    try {
+      await pend;
+      const r = await fetch(url);
+      if (r.status === 401) { location.href = '/login?erro=sessao'; return; }
+      if (!r.ok) throw new Error('Erro ' + r.status);
+      const cd = r.headers.get('content-disposition') || '', m = /filename\*=UTF-8''([^;]+)/.exec(cd);
+      const a = document.createElement('a'); a.href = URL.createObjectURL(await r.blob()); a.download = m ? decodeURIComponent(m[1]) : padrao;
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    } catch (e) { toast('Não consegui exportar: ' + e.message, 'err'); }
+  }
+  async function copiar(txt, btn) {
+    const ok = () => { const o = btn.textContent; btn.textContent = 'Copiado ✓'; setTimeout(() => { btn.textContent = o; }, 1400); };
+    try { await navigator.clipboard.writeText(txt); ok(); }
+    catch { const ta = document.createElement('textarea'); ta.value = txt; ta.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); ok(); } catch {} ta.remove(); }
+  }
+  async function abrirCliente(nome) {
+    try { await carregar(); } catch (e) { toast(e.message, 'err'); return; }
+    const i = G.findIndex(gr => norm(gr.n) === norm(nome));
+    if (i < 0) {
+      if (confirm('Este cliente ainda não tem pautas. Criar a aba "' + nome + '" agora?')) { mostrar('pautas'); render(); abrirNomeCliente(null, nome); }
+      return;
+    }
+    sel = i; mostrar('pautas'); render();
+  }
+  $('#v-pautas').addEventListener('click', async e => {
+    const b = e.target.closest('button'); if (!b) return; const gr = G[sel];
+    if (b.classList.contains('ct')) { sel = +b.dataset.g; render(); return; }
+    if (b.dataset.f) { filtro = b.dataset.f; $$('.seg button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); sync(); return; }
+    if (b.dataset.copy) { const p = gr.itens[+b.dataset.i]; copiar(b.dataset.copy === 't' ? p.t : b.dataset.copy === 'd' ? p.d : p.t + '\n\n' + p.d, b); return; }
+    if (b.dataset.edit !== undefined) { abrirPauta(gr, gr.itens[+b.dataset.edit]); return; }
+    if (b.dataset.del !== undefined) { apagarPauta(gr, gr.itens[+b.dataset.del]); return; }
+    const a = b.dataset.act;
+    if (a === 'nova') abrirPauta(gr, null);
+    else if (a === 'importar-cli') abrirImportar(gr.id);
+    else if (a === 'renomear') abrirNomeCliente(gr);
+    else if (a === 'apagar-cli') apagarCliente(gr);
+    else if (a === 'docx') baixar('/pautas/' + gr.id + '/docx', gr.n + '.docx');
+    else if (a === 'clear' && usadas(gr) && confirm('Desmarcar todas as pautas de ' + gr.n + '?')) {
+      try { await pend; await api('/pautas/' + gr.id + '/limpar', { method: 'POST' }); gr.itens.forEach(p => { p.usada = false; }); sync(); } catch (err) { toast(err.message, 'err'); }
+    }
+  });
+  $('#v-pautas').addEventListener('change', e => {
+    const c = e.target.closest('[data-chk]'); if (!c) return;
+    salvar(G[sel], G[sel].itens[+c.dataset.chk], c.checked); sync();
+  });
+
+  /* ---------- gerenciar: recarregar, cliente, pauta ---------- */
+  async function recarregar(idSel) {
+    await pend;
+    const id = idSel || (G[sel] && G[sel].id);
+    G = await api('/pautas'); carregado = true;
+    const i = G.findIndex(g => g.id === id);
+    sel = i >= 0 ? i : Math.min(sel, Math.max(0, G.length - 1));
+    render();
+  }
+
+  const dc = $('#dlg-pcliente'); let cliEdit = null;
+  function abrirNomeCliente(gr, padrao) {
+    cliEdit = gr || null;
+    $('#pc-titulo').textContent = gr ? 'Renomear cliente' : 'Novo cliente';
+    $('#pc-nome').value = gr ? gr.n : (padrao || '');
+    dc.showModal(); $('#pc-nome').focus();
+  }
+  $('#pc-cancelar').addEventListener('click', () => dc.close());
+  $('#form-pcliente').addEventListener('submit', async e => {
+    e.preventDefault();
+    const nome = $('#pc-nome').value.trim();
+    if (!nome) { toast('Informe o nome do cliente.', 'err'); return; }
+    const btn = $('#pc-salvar'); btn.disabled = true;
+    try {
+      if (cliEdit) { await jsend('/pautas/' + cliEdit.id, { nome }, 'PUT'); await recarregar(cliEdit.id); toast('Cliente renomeado.'); }
+      else { const novo = await jsend('/pautas', { nome }); await recarregar(novo.id); toast('Cliente criado. Adicione pautas ou suba um arquivo.'); }
+      dc.close();
+    } catch (err) { toast(err.message, 'err'); } finally { btn.disabled = false; }
+  });
+  async function apagarCliente(gr) {
+    const n = gr.itens.length;
+    if (!confirm('Excluir o cliente "' + gr.n + '" e ' + (n === 1 ? 'a única pauta dele' : 'as ' + n + ' pautas dele') + '? Isso não pode ser desfeito.')) return;
+    try { await pend; await api('/pautas/' + gr.id, { method: 'DELETE' }); await recarregar(); toast('Cliente excluído.'); }
+    catch (err) { toast(err.message, 'err'); }
+  }
+  $('#pt-novocli').addEventListener('click', () => abrirNomeCliente(null));
+
+  const dp = $('#dlg-pauta'); let pCtx = null;
+  const contarP = () => { const n = $('#pp-d').value.length; $('#pp-cont').textContent = n + ' / 6000'; $('#pp-cont').classList.toggle('over', n > 6000); };
+  function abrirPauta(gr, p) {
+    pCtx = { gr, p };
+    $('#pp-h').textContent = p ? 'Editar pauta' : 'Nova pauta';
+    $('#pp-cli').textContent = 'Cliente: ' + gr.n;
+    $('#pp-t').value = p ? p.t : ''; $('#pp-d').value = p ? p.d : ''; $('#pp-x2').value = p ? p.x : '';
+    $('#pp-outra').hidden = !!p; contarP();
+    dp.showModal(); $('#pp-t').focus();
+  }
+  $('#pp-d').addEventListener('input', contarP);
+  $('#pp-x').addEventListener('click', () => dp.close());
+  $('#pp-cancelar').addEventListener('click', () => dp.close());
+  async function salvarPauta(outra) {
+    const titulo = $('#pp-t').value.trim();
+    if (!titulo) { toast('Informe o título da pauta.', 'err'); $('#pp-t').focus(); return; }
+    const corpo = { titulo, descricao: $('#pp-d').value, extra: $('#pp-x2').value };
+    const { gr, p } = pCtx, btns = [$('#pp-salvar'), $('#pp-outra')];
+    btns.forEach(b => { b.disabled = true; });
+    try {
+      if (p) await jsend('/pautas/' + gr.id + '/itens/' + p.k, corpo, 'PUT');
+      else await jsend('/pautas/' + gr.id + '/itens', corpo);
+      await recarregar(gr.id);
+      toast(p ? 'Pauta salva.' : 'Pauta adicionada.');
+      if (outra) { pCtx = { gr: G[sel], p: null }; $('#pp-t').value = ''; $('#pp-d').value = ''; $('#pp-x2').value = ''; contarP(); $('#pp-t').focus(); }
+      else dp.close();
+    } catch (err) { toast(err.message, 'err'); } finally { btns.forEach(b => { b.disabled = false; }); }
+  }
+  $('#form-pauta').addEventListener('submit', e => { e.preventDefault(); salvarPauta(false); });
+  $('#pp-outra').addEventListener('click', () => salvarPauta(true));
+  async function apagarPauta(gr, p) {
+    if (!confirm('Excluir a pauta "' + (p.t.length > 80 ? p.t.slice(0, 80) + '…' : p.t) + '"?')) return;
+    try { await pend; await api('/pautas/' + gr.id + '/itens/' + p.k, { method: 'DELETE' }); await recarregar(gr.id); toast('Pauta excluída.'); }
+    catch (err) { toast(err.message, 'err'); }
+  }
+
+  /* ---------- subir pautas de um arquivo (com prévia) ---------- */
+  const di = $('#dlg-importar'); let impItens = [];
+  const impSel = () => $$('#im-list input:checked').length;
+  function impAtualizar() {
+    const n = impSel(), tot = impItens.length;
+    $('#im-conta').textContent = tot ? n + ' de ' + tot + ' selecionadas' : '';
+    const b = $('#im-enviar'); b.disabled = !n; b.textContent = n ? 'Importar ' + n + (n === 1 ? ' pauta' : ' pautas') : 'Importar';
+  }
+  function impCliente() {
+    const v = $('#im-cli').value, gr = G.find(x => x.id === v);
+    $('#im-novo-box').hidden = v !== '__novo';
+    $('#im-modo-box').hidden = !(gr && gr.itens.length);
+    if ($('#im-modo-box').hidden) document.querySelector('input[name=im-modo][value=add]').checked = true;
+  }
+  function abrirImportar(gid) {
+    impItens = []; $('#im-arq').value = ''; $('#im-nome').textContent = 'Arraste o arquivo ou clique para escolher'; $('#im-drop').classList.remove('tem');
+    $('#im-list').replaceChildren(); $('#im-prev-box').hidden = true; $('#im-vazio').hidden = false; $('#im-novo').value = '';
+    const s = $('#im-cli'); s.replaceChildren(...G.map(g => h('option', { value: g.id }, g.n)), h('option', { value: '__novo' }, '+ Novo cliente…'));
+    s.value = gid && G.some(g => g.id === gid) ? gid : (G.length ? G[sel].id : '__novo');
+    impCliente(); impAtualizar(); di.showModal();
+  }
+  $('#im-cli').addEventListener('change', impCliente);
+  $('#pt-importar').addEventListener('click', () => abrirImportar(G[sel] && G[sel].id));
+  $('#im-x').addEventListener('click', () => di.close());
+  $('#im-cancelar').addEventListener('click', () => di.close());
+  async function impLer(arq) {
+    if (!arq) return;
+    $('#im-nome').textContent = arq.name; $('#im-drop').classList.add('tem');
+    $('#im-vazio').hidden = false; $('#im-vazio').textContent = 'Lendo o arquivo…'; $('#im-prev-box').hidden = true; impItens = []; impAtualizar();
+    const fd = new FormData(); fd.append('arquivo', arq, arq.name);
+    try {
+      const r = await api('/pautas/importar/previa', { method: 'POST', body: fd });
+      impItens = r.itens;
+      $('#im-list').replaceChildren(...impItens.map((p, i) => h('label', { class: 'im-item' },
+        h('input', { type: 'checkbox', checked: 'checked' }),
+        h('div', {}, h('strong', {}, h('span', { class: 'im-n' }, (i + 1) + '.'), p.titulo),
+          h('small', {}, (p.descricao || '(sem descrição)').replace(/\s+/g, ' ').slice(0, 140))))));
+      $('#im-prev-box').hidden = false; $('#im-vazio').hidden = true; impAtualizar();
+    } catch (err) {
+      $('#im-vazio').textContent = err.message; toast(err.message, 'err');
+      $('#im-nome').textContent = 'Arraste o arquivo ou clique para escolher'; $('#im-drop').classList.remove('tem'); $('#im-arq').value = '';
+    }
+  }
+  $('#im-arq').addEventListener('change', e => impLer(e.target.files[0]));
+  ['dragenter', 'dragover'].forEach(ev => $('#im-drop').addEventListener(ev, e => { e.preventDefault(); $('#im-drop').classList.add('over'); }));
+  ['dragleave', 'drop'].forEach(ev => $('#im-drop').addEventListener(ev, e => { e.preventDefault(); $('#im-drop').classList.remove('over'); }));
+  $('#im-drop').addEventListener('drop', e => { const f = e.dataTransfer.files[0]; if (f) { try { $('#im-arq').files = e.dataTransfer.files; } catch {} impLer(f); } });
+  $('#im-list').addEventListener('change', impAtualizar);
+  $('#im-todas').addEventListener('click', () => { $$('#im-list input').forEach(c => { c.checked = true; }); impAtualizar(); });
+  $('#im-nenhuma').addEventListener('click', () => { $$('#im-list input').forEach(c => { c.checked = false; }); impAtualizar(); });
+  $('#form-importar').addEventListener('submit', async e => {
+    e.preventDefault();
+    const itens = impItens.filter((_, i) => $$('#im-list input')[i].checked);
+    if (!itens.length) return;
+    let alvo = $('#im-cli').value;
+    const substituir = !$('#im-modo-box').hidden && document.querySelector('input[name=im-modo]:checked').value === 'sub';
+    const nomeNovo = $('#im-novo').value.trim();
+    if (alvo === '__novo' && !nomeNovo) { toast('Informe o nome do novo cliente.', 'err'); $('#im-novo').focus(); return; }
+    if (substituir) { const g = G.find(x => x.id === alvo); if (!confirm('Substituir as ' + g.itens.length + ' pautas atuais de ' + g.n + ' pelas ' + itens.length + ' do arquivo? As atuais serão apagadas.')) return; }
+    const btn = $('#im-enviar'); btn.disabled = true; btn.textContent = 'Importando…';
+    try {
+      if (alvo === '__novo') alvo = (await jsend('/pautas', { nome: nomeNovo })).id;
+      const r = await jsend('/pautas/' + alvo + '/importar', { itens, substituir });
+      await recarregar(alvo); di.close();
+      toast(r.importadas + (r.importadas === 1 ? ' pauta importada.' : ' pautas importadas.'));
+    } catch (err) { toast(err.message, 'err'); impAtualizar(); }
+  });
+  $('#pt-zip').addEventListener('click', () => baixar('/pautas-todos.zip', 'pautas.zip'));
+  $('#pt-clearall').addEventListener('click', async () => {
+    const t = G.reduce((n, gr) => n + usadas(gr), 0);
+    if (!t || !confirm('Desmarcar TODAS as pautas de TODOS os clientes (' + t + ' marcadas)?')) return;
+    try { await pend; await api('/pautas/limpar-tudo', { method: 'POST' }); G.forEach(gr => gr.itens.forEach(p => { p.usada = false; })); sync(); } catch (err) { toast(err.message, 'err'); }
+  });
+  const grupo = nome => G.find(gr => norm(gr.n) === norm(nome)) || null;
+  function marcar(gid, k, usada) {
+    const gr = G.find(x => x.id === gid), p = gr && gr.itens.find(x => x.k === k);
+    if (!p) return; salvar(gr, p, usada); if (carregado && $('#pt-list')) sync();
+  }
+  return { carregar, abrirCliente, grupo, marcar, copiar };
+})();
+
+/* ================= logins (admin) ================= */
+const DESC = {
+  usuario: 'Conecta as próprias contas do Instagram e agenda posts. Só enxerga o que é dele.',
+  leitor: 'Só consulta as contas e os posts de um login do tipo Usuário (ex.: o cliente acompanhando). Não edita nada.',
+  admin: 'Cria e gerencia logins, usa semana e pautas, e enxerga e edita tudo de todos.'
+};
+function gerarSenha(n = 16) {
+  const A = 'abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789', b = new Uint32Array(n);
+  crypto.getRandomValues(b); return [...b].map(x => A[x % A.length]).join('');
+}
+function mostrarCred(usuario, senha) { $('#cred-txt').textContent = 'Usuário: ' + usuario + '\nSenha: ' + senha; $('#cred').hidden = false; }
+async function carregarLogins() { logins = await api('/usuarios'); renderLogins(); renderFiltroLogin(); renderDonos(); }
+function renderDonos() {
+  $('#n-dono').replaceChildren(...logins.filter(l => l.papel === 'usuario' && l.ativo).map(l => h('option', { value: l.id }, l.username)));
+}
+function renderLogins() {
+  const box = $('#lista-logins'); box.replaceChildren();
+  for (const l of logins) {
+    const eu_ = l.id === eu.id;
+    const meta = l.papel === 'leitor' ? 'vê os dados de ' + (l.dono || '—') : l.contas + (l.contas === 1 ? ' conta' : ' contas');
+    box.append(h('div', { class: 'login-row' + (l.ativo ? '' : ' off') },
+      h('div', { class: 'avatar' }, l.username[0].toUpperCase()),
+      h('div', { class: 'conta-info' }, h('strong', {}, l.username + (eu_ ? ' (você)' : '')),
+        h('span', { class: 'muted small' }, meta + ' · ' + (l.ultimo_login ? 'último acesso ' + fmt(l.ultimo_login) : 'nunca entrou'))),
+      h('div', { class: 'post-side' },
+        h('span', { class: 'badge p-' + l.papel }, l.papel_nome),
+        l.ativo ? null : h('span', { class: 'badge s-cancelado' }, 'Desativado'),
+        eu_ ? null : h('button', { class: 'btn-link', type: 'button', onclick: () => alternarAtivo(l) }, l.ativo ? 'Desativar' : 'Ativar'),
+        eu_ ? null : h('button', { class: 'btn-link', type: 'button', onclick: () => redefinir(l) }, 'Nova senha'),
+        eu_ ? null : h('button', { class: 'btn-link', type: 'button', onclick: () => excluirLogin(l) }, 'Excluir'))));
+  }
+}
+async function alternarAtivo(l) {
+  try { await jsend('/usuarios/' + l.id, { ativo: !l.ativo }, 'PATCH'); toast(l.ativo ? 'Login desativado.' : 'Login ativado.'); await carregarLogins(); }
+  catch (e) { toast(e.message, 'err'); }
+}
+async function redefinir(l) {
+  if (!confirm('Gerar uma nova senha para "' + l.username + '"? Ele será desconectado agora.')) return;
+  const senha = gerarSenha();
+  try { await jsend('/usuarios/' + l.id, { senha }, 'PATCH'); mostrarCred(l.username, senha); toast('Senha redefinida.'); } catch (e) { toast(e.message, 'err'); }
+}
+async function excluirLogin(l) {
+  if (!confirm('Excluir o login "' + l.username + '"? Isso não pode ser desfeito.')) return;
+  try { await api('/usuarios/' + l.id, { method: 'DELETE' }); toast('Login excluído.'); await carregarLogins(); } catch (e) { toast(e.message, 'err'); }
+}
+function atualizarTipo() { const p = $('#n-papel').value; $('#n-desc').textContent = DESC[p]; $('#n-dono-box').hidden = p !== 'leitor'; }
+$('#n-papel').addEventListener('change', atualizarTipo);
+$('#n-gerar').addEventListener('click', () => { $('#n-senha').value = gerarSenha(); });
+$('#cred-copiar').addEventListener('click', async e => {
+  try { await navigator.clipboard.writeText($('#cred-txt').textContent); e.target.textContent = 'Copiado ✓'; setTimeout(() => { e.target.textContent = 'Copiar usuário e senha'; }, 1500); }
+  catch { toast('Não consegui copiar. Selecione o texto e copie manualmente.', 'err'); }
+});
+$('#form-login').addEventListener('submit', async e => {
+  e.preventDefault();
+  const body = { username: $('#n-user').value.trim().toLowerCase(), senha: $('#n-senha').value, papel: $('#n-papel').value };
+  if (body.papel === 'leitor') body.dono_id = +$('#n-dono').value || null;
+  const btn = $('#n-criar'); btn.disabled = true;
+  try { await jsend('/usuarios', body); mostrarCred(body.username, body.senha); toast('Login "' + body.username + '" criado.'); $('#n-user').value = ''; $('#n-senha').value = ''; await carregarLogins(); }
+  catch (err) { toast(err.message, 'err'); } finally { btn.disabled = false; }
+});
+
+/* ================= minha conta ================= */
+$$('.act-sair').forEach(b => b.addEventListener('click', async () => { try { await fetch('/logout', { method: 'POST' }); } finally { location.href = '/login?saiu=1'; } }));
+$$('.act-senha').forEach(b => b.addEventListener('click', () => { $('#form-senha').reset(); $('#dlg-senha').showModal(); }));
+$('#s-cancelar').addEventListener('click', () => $('#dlg-senha').close());
+$('#form-senha').addEventListener('submit', async e => {
+  e.preventDefault();
+  const nova = $('#s-nova').value;
+  if (nova.length < 10) return toast('A nova senha precisa ter pelo menos 10 caracteres.', 'err');
+  if (nova !== $('#s-rep').value) return toast('As senhas novas não conferem.', 'err');
+  try { await jsend('/me/senha', { atual: $('#s-atual').value, nova }); $('#dlg-senha').close(); toast('Senha alterada.'); }
+  catch (err) { toast(err.message, 'err'); }
+});
+
+/* ================= início ================= */
+(async function init() {
+  const params = new URLSearchParams(location.search);
+  if (params.get('conectado')) {
+    const mensagem = params.get('transferida')
+      ? 'Conta @' + params.get('conectado') + ' transferida para este login!'
+      : 'Conta @' + params.get('conectado') + ' conectada!';
+    toast(mensagem); history.replaceState(null, '', location.pathname);
+  }
+  atualizarTipo();
+  try {
+    eu = await api('/me'); aplicarPapel();
+    if (admin()) await carregarLogins().catch(() => {});
+    await Promise.all([carregarContas(), carregarPosts()]);
+    mostrar(location.hash.slice(1) || permitidas()[0]);
+  } catch (e) { toast(e.message, 'err'); }
+  setInterval(() => { if (eu && !$('#v-posts').hidden) carregarPosts().catch(() => {}); }, 10000);
+})();
+
+/* ================= mostrar/ocultar senha (igual ao CRM) ================= */
+(function () {
+  const OLHO = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>', OLHO_OFF = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.9 4.2A10.8 10.8 0 0 1 12 4c6.5 0 10 8 10 8a17.6 17.6 0 0 1-2.2 3.2M6.6 6.6A17.4 17.4 0 0 0 2 12s3.5 8 10 8a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2M2 2l20 20"/></svg>';
+  $$('input[type=password]').forEach(input => {
+    const wrap = document.createElement('span'); wrap.className = 'pw-wrap';
+    input.parentNode.insertBefore(wrap, input); wrap.appendChild(input); input.classList.add('inp');
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'pw-eye'; b.title = 'Mostrar senha'; b.setAttribute('aria-label', 'Mostrar senha'); b.setAttribute('aria-pressed', 'false'); b.innerHTML = OLHO;
+    b.addEventListener('mousedown', e => e.preventDefault());
+    b.addEventListener('click', () => {
+      const show = input.type === 'password'; input.type = show ? 'text' : 'password';
+      const label = show ? 'Ocultar senha' : 'Mostrar senha';
+      b.innerHTML = show ? OLHO_OFF : OLHO; b.title = label; b.setAttribute('aria-label', label); b.setAttribute('aria-pressed', String(show));
+    });
+    wrap.appendChild(b);
+  });
+})();
+
+</script>
+</body>
+</html>
